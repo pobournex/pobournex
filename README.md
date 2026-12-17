@@ -10,6 +10,7 @@ DevOps / Cloud / SRE engineer. I build infrastructure as code, run Kubernetes, a
 
 | Project | What it shows |
 | --- | --- |
+| [k8s-cicd-self-hosted-runner](https://github.com/pobournex/k8s-cicd-self-hosted-runner) | Self-hosted GitHub Actions runner on Kubernetes: builds, deploys, rolls back automatically on a failed health check, and flags drift daily |
 | [azure-incident-tracker](https://github.com/pobournex/azure-incident-tracker) | Three-tier Azure app: Terraform provisions it, Ansible configures it, GitHub Actions deploys it with keyless OIDC |
 | [pobournex-cluster-ops](https://github.com/pobournex/pobournex-cluster-ops) | GitOps for my 3-node K3s cluster with Argo CD, running since Feb 2026 |
 | [k8s-sre-metrics-lab](https://github.com/pobournex/k8s-sre-metrics-lab) | CronJob, Redis and a Flask dashboard on K3s, exposed with MetalLB and autoscaled by an HPA, proven under load |
